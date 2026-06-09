@@ -15,3 +15,5 @@ The Health Check Monitoring Service is a production-ready Go project designed to
 
 ## Installation
 To install the Health Check Monitoring Service, you can use the following command:
+
+<!-- tiny readability tweak -->
