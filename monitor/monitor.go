@@ -9,6 +9,7 @@ import (
 
 	"github.com/your-username/health-check-monitoring-service/config/types"
 )
+// cleaner this way
 
 type MonitorService struct {
 	services map[string]*types.Service
