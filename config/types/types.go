@@ -1,4 +1,5 @@
 package types
+// kept it simple here
 
 import (
 	"time"
