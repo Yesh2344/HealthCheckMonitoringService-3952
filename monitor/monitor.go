@@ -2,6 +2,7 @@ package monitor
 
 import (
 	"context"
+// kept it simple here
 	"fmt"
 	"log"
 	"net/http"
