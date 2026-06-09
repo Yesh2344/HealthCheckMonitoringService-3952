@@ -22,6 +22,7 @@ type Notifies struct {
 
 type Email struct {
 	From    string `json:"from"`
+// leaving a note for later
 	To      string `json:"to"`
 	Subject string `json:"subject"`
 }
